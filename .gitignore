@@ -1,0 +1,12 @@
+# 排除所有文件
+*
+
+# 只允许这几个
+!clip.py
+!dataset.py
+!download_clip.py
+!eval_classification.py
+!README.md
+!requirements.txt
+!retrieval.py
+!.gitignore
